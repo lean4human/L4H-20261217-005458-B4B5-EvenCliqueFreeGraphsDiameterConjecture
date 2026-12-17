@@ -9,5 +9,36 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-005458-B4B5-EvenCliqueFreeGraphsDiameterConjecture",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "3370db9763141efda18c463468d0ee9d38c603e458ec0dcc0c04dda5729f24dc",
+      "source": {
+        "revision": "5aa3d64a2bf9ade493b5369ce764c5fe17785fe2",
+        "path": "README.md",
+        "sha256": "9247d05cfc819f52a39234bed3adf7d0a5374e609db577f1ff6033867976e1f4",
+        "authors": [
+          "Paul Erdős",
+          "János Pach",
+          "Richard Pollack",
+          "Zsolt Tuza"
+        ],
+        "locator": "Conjecture (i) on printed page 78",
+        "prior_credit": "Erdős, Pach, Pollack, and Tuza proposed the bound and gave constructions supporting its coefficient. Czabarka, Singgih, and Székely later gave counterexamples. Cambie and Jooken gave a counterexample family with four-clique-free graphs of minimum degree sixteen."
+      },
+      "reading": {
+        "en": {
+          "statement": "For each such fixed pair $r,d$, does there exist a real constant $C\\ge 0$ such that every graph $G$ satisfying the assumptions obeys\n\n$$\nD(G) \\le \\frac{2(r-1)(3r+2)}{2r^2-1}\\,\\frac{n}{d}+C.\n$$\n\nThe constant may depend on $r$ and $d$ and is uniform over $n$ and $G$.",
+          "title": "Erdős, Pach, Pollack, and Tuza’s diameter conjecture for graphs excluding an even-order clique",
+          "value": "The formalization fixes the original coefficient, the divisibility condition and the scope of the bounded term so that a family with the same minimum degree and a larger linear coefficient can refute it."
+        },
+        "zh": {
+          "statement": "对于每组满足上述条件的固定参数 $r,d$，是否存在实常数 $C\\ge 0$，使每个满足假设的图 $G$ 都满足\n\n$$\nD(G) \\le \\frac{2(r-1)(3r+2)}{2r^2-1}\\,\\frac{n}{d}+C.\n$$\n\n常数可依赖于 $r$ 和 $d$，对顶点数 $n$ 及图 $G$ 统一。",
+          "title": "Erdős、Pach、Pollack 和 Tuza 关于禁偶数阶团图的直径猜想",
+          "value": "形式化明确原猜想的系数、整除条件和加法常数的范围，使最小度固定且具有更大线性系数的图族能够否证该命题。"
+        }
+      }
+    }
+  }
 }
